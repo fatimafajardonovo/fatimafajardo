@@ -1,48 +1,51 @@
-# Hola, soy Fátima 👋
+# Hi, I'm Fátima 👋
 
-**SEO Senior** en EDUCA EDTECH Group y estudiante del **Título Superior en Diseño y
-Desarrollo Web**. Combino el posicionamiento orgánico con el desarrollo para entender
-una web de principio a fin: cómo se construye, cómo se mide y cómo se encuentra.
+**Senior SEO Specialist** and student of the **Higher Degree in Web Design and Development**. I combine organic search expertise with full stack development to understand a website from end to end: how it's built, how it's measured and how it gets found.
 
-## 🔭 En qué estoy ahora
-- Cursando el Título Superior en Diseño y Desarrollo Web (CEI)
-- Subiendo aquí mis prácticas y proyectos de clase
-- Profundizando en SEO técnico y en cómo se relaciona con el código
+## What I'm up to
+- Studying Web Design and Development at CEI (Centro de Estudios de Innovación)
+- Building full stack projects with Node.js and MongoDB
+- Digging deeper into technical SEO and how it connects with code
 
-## 🛠️ Tecnologías y herramientas
-**Desarrollo:** HTML5 · CSS · JavaScript · Git · Figma
-**SEO:** SEO técnico · On-page / Off-page · Keyword research · Auditorías · Semrush
+## Tech & Tools
+**Front-end:** HTML5 · CSS3 · JavaScript · Flexbox · CSS Grid · BEM · Figma
+**Back-end & data:** Node.js · MongoDB · Mongoose · MongoDB Atlas · REST APIs
+**Deployment & version control:** Git · GitHub · Vercel
+**SEO:** Technical SEO · On-page / Off-page · Keyword research · Audits · Semrush
 
-## 📂 Proyectos destacados
+## 📂 Featured Projects
 
 ### 🎤 [TEDxGranada](https://github.com/fatimafajardonovo/tedxgranada)
-Proyecto final de la asignatura **FullStack**. Rediseño de la web de TEDxGranada con
-una base de datos en **MongoDB** (usuarios, eventos y entradas de blog) que organiza
-ediciones, ponentes y patrocinadores.
+Final project for the **Full Stack** course. A redesign of the TEDxGranada website,
+backed by a **MongoDB** database (users, events and blog posts) that organizes
+editions, speakers and sponsors.
 
 ### 🏛️ [Universidades-Espanolas](https://github.com/fatimafajardonovo/Universidades-Espanolas)
-Plataforma web con **HTML5, CSS3 y JavaScript nativo**: estructura semántica, diseño
-responsive con **Flexbox y CSS Grid**, Custom Properties y metodología **BEM**.
+Web platform built with **HTML5, CSS3 and vanilla JavaScript**: semantic structure,
+responsive design with **Flexbox and CSS Grid**, Custom Properties and the **BEM**
+methodology.
 
 ### 🛒 [TechParts-Store](https://github.com/fatimafajardonovo/TechParts-Store)
-API de gestión de inventario para una tienda de componentes de ordenador con
-**Node.js, Mongoose y MongoDB Atlas**, desplegada en **Vercel**.
+Inventory management API for a computer components store, built with **Node.js,
+Mongoose and MongoDB Atlas** and deployed on **Vercel**.
 
 ### 🚚 [fleet-track-logistics](https://github.com/fatimafajardonovo/fleet-track-logistics)
-Ciclo completo **CRUD** con **Mongoose y MongoDB**, usando consultas con operadores
-avanzados (`$or`, `$regex`, `$exists`, `$all`, `$inc`, `$push`, `$pull`).
+Full **CRUD** cycle with **Mongoose and MongoDB**, using advanced query operators
+(`$or`, `$regex`, `$exists`, `$all`, `$inc`, `$push`, `$pull`).
 
 ### 🧠 [Neuron](https://github.com/fatimafajardonovo/Neuron)
-Maquetación con **HTML, CSS y JavaScript vanilla** a partir de un diseño en **Figma**.
+Layout built with **HTML, CSS and vanilla JavaScript** from a **Figma** design.
 
-## 🎓 Formación
-- Título Superior en Diseño y Desarrollo Web, CEI
-- Máster en SEO Técnico, Asdrubal Academy
-- Grado en Marketing e Investigación de Mercados
+## 🎓 Education
+- Higher Degree in Web Design and Development, CEI
+- Master's in Technical SEO, Asdrubal Academy
+- Degree in Marketing and Market Research
 
-## 🌍 Más sobre mí
-- Chief Marketing Officer en TEDxGranada (voluntariado)
-- Idiomas: español nativo · inglés B2 (Cambridge First)
+## 🌍 More about me
+- Chief Marketing Officer at TEDxGranada (volunteer work)
+- Languages: Spanish (native) · English (B2, Cambridge First)
 
-## 📫 Contacto
-- LinkedIn: https://www.linkedin.com/in/fatimafajardonovo/
+## 📫 Get in touch
+- 💼 [LinkedIn](ENLACE-A-TU-LINKEDIN)
+- 🎨 [Figma](https://www.figma.com/@fatimafajardo)
+- ▲ [Vercel](https://vercel.com/fatima-fajardo)
