@@ -46,6 +46,5 @@ Layout built with **HTML, CSS and vanilla JavaScript** from a **Figma** design.
 - Languages: Spanish (native) · English (B2, Cambridge First)
 
 ## 📫 Get in touch
-- 💼 [LinkedIn](ENLACE-A-TU-LINKEDIN)
 - 🎨 [Figma](https://www.figma.com/@fatimafajardo)
 - ▲ [Vercel](https://vercel.com/fatima-fajardo)
